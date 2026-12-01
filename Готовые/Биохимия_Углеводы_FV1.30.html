@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#111827"><title>Биохимия / Углеводы — Устный тренажёр</title>
+<meta name="theme-color" content="#181b1f"><title>Биохимия / Углеводы — Устный тренажёр</title>
 <style>
 :root{--bg:#0b1020;--panel:#131b2e;--panel2:#1a2540;--text:#edf2ff;--muted:#9aa8c4;--line:#293653;--accent:#8b9cff;--good:#48c7a2;--warn:#f2bd62}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 20% 0%,#1a2850 0,transparent 42%),var(--bg);color:var(--text);font:16px/1.55 Inter,system-ui,-apple-system,Segoe UI,sans-serif}
@@ -312,6 +312,112 @@ button,select,input{touch-action:manipulation}
  .exam-actions button{grid-column:1!important}
 }
 
+
+/* Тема как в index.html: серый с лёгким голубым оттенком */
+:root{
+ color-scheme:dark;
+ --bg:#181b1f;--panel:#232830;--panel2:#2a323d;--text:#eef3f8;
+ --muted:#a7b2bf;--line:#3c4652;--accent:#9ccbe6;--accent-strong:#6fa8c9;
+ --good:#8fc7b0;--warn:#e0bd85;
+}
+html,body{
+ background:#181b1f!important;
+ background-image:radial-gradient(ellipse at 20% 0%,#2a3641 0,transparent 44%)!important;
+ color:#eef3f8!important;
+}
+.wrap{background:transparent!important}
+.side,.main,.mode-panel{
+ background:#232830!important;border-color:#3c4652!important;
+ box-shadow:0 5px 20px #10141a55!important;color:#eef3f8!important;
+}
+button,.mode-btn,.q-item{
+ background:#2a323d!important;color:#dfe7ef!important;
+ border-color:#3f4a57!important;box-shadow:none!important;
+}
+button:hover,.search:focus{
+ background:#313b47!important;border-color:#9ccbe6!important;color:#fff!important;
+}
+button.primary,.filters button.active,.mode-btn.active,.q-item.active{
+ background:#38505f!important;color:#eaf6ff!important;border-color:#6fa8c9!important;
+}
+button:disabled{
+ background:#20252b!important;color:#6f7a86!important;
+ border-color:#333c46!important;opacity:.7;
+}
+button.good{border-color:#4f8a74!important;color:#a6e3c9!important}
+button.again{border-color:#8a6b3d!important;color:#f0cf9a!important}
+.logo{
+ background:linear-gradient(135deg,#a9d4ea,#6f9fbd)!important;color:#1a2028!important;
+}
+.brand h1,.question{color:#eef3f8!important}
+.eyebrow,.q-num,.flash-label,.answer-definition strong,
+.answer-step b{color:#9ccbe6!important}
+.brand p,.pill,.mode-help,.card-top,.hint,.footer,.manual-ref,.empty,
+.card-tools{color:#a7b2bf!important}
+.pill{background:#272e36!important;border-color:#3c4652!important}
+.search,input,textarea,select{
+ background:#20262d!important;color:#eef3f8!important;border-color:#3f4a57!important;
+}
+.search::placeholder{color:#7f8b98}
+.card-tools select{border-color:#3f4a57!important}
+.q-item{background:#20262d!important;border-color:transparent!important}
+.q-item.active{background:#2f3b47!important;border-color:#5c84a0!important;color:#eaf6ff!important}
+.answer,.answer p,.answer li,.answer-definition span,.hard-item{color:#dbe4ee!important}
+.answer-section{
+ background:linear-gradient(90deg,#2c3a4788,transparent)!important;
+ border-left-color:#9ccbe6!important;color:#cfe6f5!important;
+}
+.answer-list li::marker{color:#9ccbe6!important}
+.answer-callout,.outline-box,.answer-step,.answer-definition{
+ background:#20262d!important;color:#dbe4ee!important;border-color:#3f4a57!important;
+}
+.note{background:#2a2620!important;border-color:#7a6647!important;color:#ecd9b6!important}
+.note strong,.outline-box strong{color:#f2d9a8!important}
+.progress,.stats-track{background:#2f3944!important}
+.progress span,.stats-track div{background:linear-gradient(90deg,#6fa8c9,#8fc7b0)!important}
+.answer table,.answer td,.answer th{
+ background:#20262d!important;color:#dbe4ee!important;border-color:#3f4a57!important;
+}
+.answer th{background:#2c3540!important}
+.rate-panel,.flashcard,.stat-card{
+ background:#20262d!important;border-color:#3c4652!important;color:#dfe7ef!important;
+}
+.card-back,.hard-item{border-color:#3c4652!important}
+.answer-visual{background:#20262d!important;border-color:#3c4652!important}
+.answer-visual .visual-title{color:#a7b2bf!important}
+.answer-visual .node{fill:#2a323d!important;stroke:#6f8ea3!important}
+.answer-visual .node-accent,.answer-visual .node-green{
+ fill:#33414e!important;stroke:#8fb6cc!important;
+}
+.answer-visual text{fill:#e6eef6!important}
+.answer-visual .arrow,#gngArrow path{stroke:#9ccbe6!important}
+.revision-table{background:#20262d!important;border-color:#3c4652!important}
+.revision-table summary{color:#dfe7ef!important}
+.revision-table summary:after{color:#9ccbe6!important}
+.table-scroll{border-color:#3c4652!important}
+.revision-table th,.revision-table td{border-color:#39434f!important}
+.revision-table thead th{background:#2c3540!important;color:#cfe6f5!important}
+.revision-table tbody th{background:#272e36!important;color:#cfe6f5!important}
+.revision-table tbody td{background:#232830!important;color:#dbe4ee!important}
+.revision-table tbody tr:nth-child(even) th,
+.revision-table tbody tr:nth-child(even) td{background:#272e36!important;color:#dfe7ef!important}
+.quiz-option{
+ background:#2a323d!important;border-color:#3f4a57!important;color:#dfe7ef!important;
+}
+.quiz-option:hover{border-color:#6fa8c9!important;background:#313b47!important}
+.quiz-option-letter{color:#9ccbe6!important}
+.quiz-option input{accent-color:#6fa8c9!important}
+.quiz-option.is-selected{border-color:#6fa8c9!important;background:#313b47!important}
+.quiz-option.is-correct{border-color:#8fc7b0!important;background:#2c423a!important;color:#eafff6!important}
+.quiz-option.is-wrong{border-color:#c98a8a!important;background:#3a262c!important;color:#ffecec!important}
+.quiz-option-status,.quiz-correct-label{color:#dfe7ef!important}
+.quiz-feedback{border-color:#4f6f86!important;background:#222a32!important;color:#dfe7ef!important}
+#cardParent{color:#8fa0b1!important}
+#cardFull{color:#dfe7ef!important}
+#cardReviewOnly.active{background:#38505f!important;border-color:#6fa8c9!important}
+a{color:#9ccbe6}
+::selection{background:#6fa8c9;color:#101820}
+*{scrollbar-color:#5c6b79 #20262d}
 </style></head><body><noscript><div style="margin:12px;padding:14px;border:1px solid #777;border-radius:12px;background:#303030;color:#eee">Для работы тренажёра включите JavaScript и откройте файл в Safari или другом браузере, а не во встроенном просмотрщике файлов.</div></noscript><div class="wrap">
 <header class="top"><div class="brand"><div class="logo">Б</div><div><h1>Биохимия / Углеводы</h1><p>Устный тренажёр</p></div></div></header>
 <div class="layout"><aside class="side"><input class="search" id="search" placeholder="Поиск по вопросам и ответам…"><div class="q-list" id="qList"></div></aside>
