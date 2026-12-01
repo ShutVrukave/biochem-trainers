@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#181b1f">
+<title>Биохимия — тренажёр</title>
+<style>
+:root{
+  --bg:#181b1f;
+  --panel:#232830;
+  --panel-hover:#2a323d;
+  --text:#eef3f8;
+  --muted:#a7b2bf;
+  --line:#3c4652;
+  --accent:#9ccbe6;
+  --accent-strong:#6fa8c9;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  min-height:100vh;
+  background:radial-gradient(ellipse at 20% 0%,#2a3641 0,transparent 44%),var(--bg);
+  color:var(--text);
+  font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+.wrap{max-width:940px;margin:0 auto;padding:42px 22px 60px}
+.top{display:flex;align-items:center;gap:14px;margin-bottom:32px}
+.logo{
+  width:52px;height:52px;border-radius:16px;
+  background:linear-gradient(135deg,#a9d4ea,#6f9fbd);
+  display:grid;place-items:center;color:#1a2028;font-size:26px;font-weight:900;
+}
+h1{margin:0;font-size:clamp(24px,4vw,34px);line-height:1.15}
+.subtitle{margin:5px 0 0;color:var(--muted);font-size:14px}
+.section-title{
+  margin:26px 0 12px;color:var(--muted);font-size:12px;font-weight:800;
+  letter-spacing:.1em;text-transform:uppercase;
+}
+.list{display:grid;gap:12px}
+.card{
+  display:block;padding:20px 22px;border:1px solid var(--line);border-radius:18px;
+  background:rgba(35,40,48,.92);color:var(--text);text-decoration:none;
+  transition:border-color .15s,transform .15s,background .15s;
+}
+.card:hover{
+  border-color:var(--accent);
+  background:var(--panel-hover);
+  transform:translateY(-2px);
+}
+.card h2{margin:0 0 5px;font-size:19px}
+.card p{margin:0;color:var(--muted);font-size:14px}
+.tag{
+  display:inline-block;margin-bottom:9px;padding:3px 9px;
+  border:1px solid #4d7f9b;border-radius:999px;color:var(--accent);
+  font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;
+}
+.footer{margin-top:34px;color:#7f8b98;font-size:12px;text-align:center}
+@media(max-width:520px){
+  .wrap{padding:26px 14px 40px}
+  .top{align-items:flex-start}
+  .card{padding:17px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="logo">Б</div>
+    <div>
+      <h1>Биохимия</h1>
+      <p class="subtitle">Устный тренажёр</p>
+    </div>
+  </header>
+
+  <main>
+    <div class="section-title">Готовые тренажёры</div>
+    <div class="list">
+      <a class="card" href="Готовые/Биохимия_Углеводы_FV1.30.html">
+        <span class="tag">Готово</span>
+        <h2>Биохимия / Углеводы</h2>
+        <p>369 тестовых вопросов, обычная и случайная подборки, повторение ошибок и сохранение прогресса.</p>
+      </a>
+    </div>
+  </main>
+
+  <footer class="footer">
+    АУЕ «ШСВ УГМУ БИОХИМИЯ»
+  </footer>
+</div>
+</body>
+</html>
