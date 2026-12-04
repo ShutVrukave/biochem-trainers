@@ -823,7 +823,7 @@ function mountCardImages() {
 function cardImgLabel(name) {
   return String(name || '')
     .replace(/^img/, '')
-    .replace(/\.(gif|svg|png)$/i, '')
+    .replace(/\.svg$/i, '')
     .replace(/_/g, ' ')
     .replace(/([а-яёa-z])([А-ЯЁA-Z])/g, '$1 $2');
 }
